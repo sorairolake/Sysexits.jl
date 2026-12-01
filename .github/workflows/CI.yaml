@@ -40,7 +40,7 @@ jobs:
             version: "1"
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
       - name: Setup Julia environment
         uses: julia-actions/setup-julia@v3.0.3
         with:
@@ -57,7 +57,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
       - name: Setup Julia environment
         uses: julia-actions/setup-julia@v3.0.3
         with:
@@ -73,9 +73,9 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
       - name: Setup Node.js environment
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v7.1.0
         with:
           node-version: 26
       - name: Run formatter in check mode
