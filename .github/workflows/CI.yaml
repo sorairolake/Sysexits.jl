@@ -40,26 +40,26 @@ jobs:
             version: "1"
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Julia environment
-        uses: julia-actions/setup-julia@v3.0.3
+        uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: ${{ matrix.version }}
           arch: ${{ (matrix.os-alias == 'macos' && matrix.version-alias == 'latest') && 'aarch64' || 'x64' }}
           force-arch: ${{ (matrix.os-alias == 'macos' && matrix.version-alias == 'minimum') && 'true' || 'false' }}
       - name: Build a package
-        uses: julia-actions/julia-buildpkg@v1.7.0
+        uses: julia-actions/julia-buildpkg@e3eb439fad4f9aba7da2667e7510e4a46ebc46e1 # v1.7.0
       - name: Run tests
-        uses: julia-actions/julia-runtest@v1.13.0
+        uses: julia-actions/julia-runtest@e89ac6c957d7c4d7e0cb3162f12d8290a008f9d1 # v1.13.0
 
   fmt:
     name: Format
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Julia environment
-        uses: julia-actions/setup-julia@v3.0.3
+        uses: julia-actions/setup-julia@da908477b5db94c10ffce8cfea9f2b3b9d5db687 # v3.0.3
         with:
           version: "1" # automatically expands to the latest stable release of Julia
       - name: Run formatter in check mode
@@ -73,9 +73,9 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Node.js environment
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 26
       - name: Run formatter in check mode
