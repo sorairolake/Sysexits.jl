@@ -12,24 +12,7 @@
     ":configMigration",
   ],
   minimumReleaseAge: "7 days",
-  cargo: {
-    extends: [":maintainLockFilesWeekly"],
-    rangeStrategy: "bump",
-  },
-  deno: {
-    extends: [":maintainLockFilesWeekly"],
-  },
-  npm: {
-    extends: [":maintainLockFilesWeekly"],
-  },
-  pep621: {
-    extends: [":maintainLockFilesWeekly"],
-    packageRules: [
-      {
-        matchDepTypes: ["requires-python", "build-system.requires"],
-        enabled: false,
-      },
-    ],
+  julia: {
     rangeStrategy: "bump",
   },
 }
