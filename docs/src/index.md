@@ -1,6 +1,6 @@
 # Sysexits.jl
 
-[![CI](https://img.shields.io/github/actions/workflow/status/sorairolake/Sysexits.jl/CI.yaml?branch=develop&style=for-the-badge&logo=github&label=CI)](https://github.com/sorairolake/Sysexits.jl/actions?query=branch%3Adevelop+workflow%3ACI++)
+[![CI](https://img.shields.io/github/actions/workflow/status/sorairolake/Sysexits.jl/ci.yaml?branch=develop&style=for-the-badge&logo=github&label=CI)](https://github.com/sorairolake/Sysexits.jl/actions?query=branch%3Adevelop+workflow%3ACI++)
 [![JuliaHub](https://img.shields.io/badge/JuliaHub-Sysexits-mediumorchid?style=for-the-badge&logo=julia)](https://juliahub.com/ui/Packages/General/Sysexits)
 
 [Sysexits.jl](https://github.com/sorairolake/Sysexits.jl) provides the system
